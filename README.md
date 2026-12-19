@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/manta-banner.svg" alt="manta - one operator, a quiet fleet" width="100%">
+</p>
+
 ### Hi, I'm Mẫn 👋
 
 Mobile Lead building fintech products with an **AI-first** team.
